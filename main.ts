@@ -1,6 +1,7 @@
-// The End Is Nigh — make.fun entry
+// The End Is Nigh — make.fun entry (funniest doomsday prediction, one line)
 // One line: a date that cannot exist, and the reason it ends us anyway.
 // The day and the joke are the same idea: out of days, out of patience.
+// Gate: /output/entry.txt, UTF-8, 1-200 characters, not only whitespace.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
